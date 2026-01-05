@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VictoryEdu Persiapan UTBK</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #6B46C1 0%, #4299E1 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .transition-all {
+            transition: all 0.3s ease;
+        }
+        html {
+        scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <i class="fas fa-child-reaching text-purple-600 text-2xl mr-2"></i>
+                <a href="#" class="text-xl font-bold text-gray-800">Victory<span class="text-purple-600">Edu</span></a>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-gray-700 hover:text-purple-600 transition-all">Beranda</a>
+                <a href="#about" class="text-gray-700 hover:text-purple-600 transition-all">Tentang Kami</a>
+                <a href="#program" class="text-gray-700 hover:text-purple-600 transition-all">Program</a>
+                <a href="#promo" class="text-gray-700 hover:text-purple-600 transition-all">Promo</a>
+                <a href="#contact" class="text-gray-700 hover:text-purple-600 transition-all">Kontak</a>
+            </div>
+            <button class="md:hidden text-gray-700 focus:outline-none">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient text-white py-20">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0 animate__animated animate__fadeInLeft">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Bimbingan Belajar Persiapan Menghadapi UN, UTBK</h1>
+                <p class="text-xl mb-8">Persiapkan secara matang untuk menembus sekolah dan perguruan tinggi impianmu !!</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#program" class="bg-white text-purple-600 px-6 py-3 rounded-lg font-semibold text-center hover:bg-gray-100 transition-all">Lihat Program</a>
+                    <a href="#contact" class="bg-transparent border-2 border-white px-6 py-3 rounded-lg font-semibold text-center hover:bg-white hover:text-purple-600 transition-all">Daftar Sekarang</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 animate__animated animate__fadeInRight">
+                <img src="belajar.jpg" alt="Anak Belajar" class="rounded-lg shadow-2xl w-full">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12 animate__animated animate__fadeIn">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Tentang Victory Edu</h2>
+                <div class="w-20 h-1 bg-purple-600 mx-auto"></div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 animate__animated animate__fadeInLeft">
+                    <img src="gambar ruang.png" alt="Tentang Kami" class="rounded-lg shadow-lg w-full">
+                </div>
+                <div class="md:w-1/2 md:pl-12 animate__animated animate__fadeInRight">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">Metode Belajar yang Menyenangkan</h3>
+                    <p class="text-gray-600 mb-4">VictoryEdu Program intensif untuk siswa kelas 3 SMP, 3 SMA dan Gap Year, yang akan menghadapi Ujian Memasuki Sekolah Favorit, SNBP, UTBK SNBT, IUP, dan seleksi mandiri PTN.</p>
+                    <p class="text-gray-600 mb-6">Berlokasi di Nganjuk, Jawa Timur, Indonesia dengan berbagai kelebihan di VictoryEdu.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="flex items-start">
+                            <i class="fas fa-check-circle text-purple-600 mt-1 mr-2"></i>
+                            <span class="text-gray-700">Guru berpengalaman di bidangnya</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-check-circle text-purple-600 mt-1 mr-2"></i>
+                            <span class="text-gray-700">Kurikulum yang menyesuaikan Kemendikbud</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-check-circle text-purple-600 mt-1 mr-2"></i>
+                            <span class="text-gray-700">Materi disesuaikan kebutuhan</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-check-circle text-purple-600 mt-1 mr-2"></i>
+                            <span class="text-gray-700">Laporan perkembangan berkala</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Section -->
+    <section id="program" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12 animate__animated animate__fadeIn">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Program Kami</h2>
+                <div class="w-20 h-1 bg-purple-600 mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Berbagai program intensid untuk menyiapkan secara matang untuk meraih Sekolah Favorit, SNBP, UTBK SNBT, IUP, dan seleksi mandiri PTN.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Program 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transition-all card-hover animate__animated animate__fadeInUp animate__delay-1s">
+                    <div class="h-48 bg-purple-100 flex items-center justify-center">
+                        <i class="fas fa-book text-purple-600 text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Bimbel UN</h3>
+                        <p class="text-gray-600 mb-4">Program persiapan khusus untuk menghadapi Ujian Nasional (UN) dengan pendalaman materi sesuai kisi-kisi terbaru. Fokus pada pemahaman konsep, latihan soal tipe UN, dan strategi pengerjaan cepat. Dilengkapi dengan try out berkala untuk mengukur kesiapan siswa.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-purple-600 font-bold">Rp. 800.000 mulai semester 2 kelas 6, 9, 12</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Program 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transition-all card-hover animate__animated animate__fadeInUp animate__delay-2s">
+                    <div class="h-48 bg-blue-100 flex items-center justify-center">
+                        <i class="fas fa-book text-blue-600 text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Bimbel UTBK</h3>
+                        <p class="text-gray-600 mb-4">Program intensif untuk persiapan Ujian Tulis Berbasis Komputer (UTBK) dengan pendekatan:</br>
+                                1. TPS (Tes Potensi Skolastik): Penalaran umum, kuantitatif, verbal, dan logika</br>
+                                2. TKA (Tes Kompetensi Akademik): Saintek/Soshum sesuai jurusan PTN tujuan</br>
+                                3. Latihan CBT (Computer-Based Test): Simulasi ujian dengan sistem mirip UTBK asli</br>
+                                4. Prediksi Soal & Strategi Mengerjakan: Trik cepat menjawab soal high-yield</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-blue-600 font-bold">Rp. 1.200.000 mulai semester 2 kelas 12</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Program 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transition-all card-hover animate__animated animate__fadeInUp animate__delay-3s">
+                    <div class="h-48 bg-green-100 flex items-center justify-center">
+                        <i class="fas fa-book text-green-600 text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Bimbel Kedinasan</h3>
+                        <p class="text-gray-600 mb-4">Persiapan khusus untuk masuk Sekolah Kedinasan (STAN, STIS, IPDN, AKPOL, dll.), meliputi:</br>
+                            1. Tes Akademik: Matematika, Bahasa Indonesia, Inggris, dan pengetahuan umum</br>
+                            2. Tes Psikotes & SKD (TWK, TIU, TKP): Latihan soal CPNS-style</br>
+                            3. Tes Fisik & Kesehatan: Panduan dan simulasi</br>
+                            4. Wawancara & Pantukhir: Pelatihan komunikasi dan mental</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-green-600 font-bold">Rp. 900.000 mulai semester 2 kelas 12</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Program 4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transition-all card-hover animate__animated animate__fadeInUp animate__delay-1s">
+                    <div class="h-48 bg-pink-100 flex items-center justify-center">
+                        <i class="fas fa-book text-pink-600 text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">SMA Kelas 10, 11, 12</h3>
+                        <p class="text-gray-600 mb-4">Kelas 10: Pembelajaran berbasis pemahaman konsep dasar untuk persiapan jurusan IPA/IPS</br>
+                        Kelas 11: Pemantapan materi dan persiapan ujian sekolah</br>
+                        Kelas 12: Fokus UN, UTBK, dan seleksi PTN/PTS</br>
+                        Kurikulum Lengkap: Matematika, Fisika, Kimia, Biologi, Ekonomi, Sosiologi, dll.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-pink-600 font-bold">Rp. 600.000 / semester</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Program 5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transition-all card-hover animate__animated animate__fadeInUp animate__delay-2s">
+                    <div class="h-48 bg-red-100 flex items-center justify-center">
+                        <i class="fas fa-book text-red-600 text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">SMP Kelas 7, 8, 9</h3>
+                        <p class="text-gray-600 mb-4">Kelas 7 & 8: Penguatan konsep dasar dan persiapan ujian harian</br>
+                            Kelas 9: Persiapan UN dan ujian masuk SMA favorit</br>
+                            Materi Prioritas: Matematika, IPA, Bahasa Inggris, dan Bahasa Indonesia</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-red-600 font-bold">Rp. 600.000 / semester</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Program 6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transition-all card-hover animate__animated animate__fadeInUp animate__delay-3s">
+                    <div class="h-48 bg-yellow-100 flex items-center justify-center">
+                        <i class="fas fa-book text-yellow-600 text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">SD Kelas 5 & 6</h3>
+                        <p class="text-gray-600 mb-4">Kelas 5: Pembelajaran interaktif untuk membangun logika dasar
+                            Kelas 6: Persiapan ujian sekolah dan masuk SMP favorit
+                            Fokus: Matematika, Sains, dan Literasi dengan metode Fun Learning.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-600 font-bold">Rp. 600.000 / semester</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo UTBK Section -->
+    <section id="promo" class="py-16 bg-purple-700 text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12 animate__animated animate__fadeIn">
+                <h2 class="text-3xl font-bold mb-4">Promo Spesial Menjelang UTBK!</h2>
+                <div class="w-20 h-1 bg-white mx-auto"></div>
+                <p class="mt-4 max-w-2xl mx-auto">Manfaatkan promo menarik kami untuk persiapan UTBK yang lebih maksimal.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Promo 1 -->
+                <div class="bg-white text-gray-800 rounded-lg shadow-xl overflow-hidden transition-all card-hover animate__animated animate__pulse animate__infinite animate__slower">
+                    <div class="bg-yellow-400 py-3 px-6">
+                        <h3 class="text-xl font-bold text-center">PAKET GOLD</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-center mb-6">
+                            <span class="text-4xl font-bold">Rp 1.500.000</span>
+                            <span class="text-gray-600 block">/ Lolos UTBK Tahun 2025</span>
+                        </div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>1 Minggu 4x Pertemuan</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>1,5 Jam Per Hari</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Guru khusus UTBK</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Try out berkala</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Konsultasi belajar</span>
+                            </li>
+                        </ul>
+                        <button class="w-full bg-purple-600 hover:bg-purple-700 text-white py-3 rounded-lg font-semibold transition-all">Daftar Sekarang</button>
+                    </div>
+                </div>
+                
+                <!-- Promo 2 (Highlighted) -->
+                <div class="relative bg-white text-gray-800 rounded-lg shadow-xl overflow-hidden transition-all card-hover transform scale-105 animate__animated animate__pulse animate__infinite animate__slower">
+                    <div class="absolute top-0 right-0 bg-red-500 text-white px-4 py-1 text-sm font-bold rounded-bl-lg">POPULER</div>
+                    <div class="bg-purple-600 py-3 px-6">
+                        <h3 class="text-xl font-bold text-center text-white">PAKET PLATINUM</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-center mb-6">
+                            <span class="text-4xl font-bold">Rp 1.000.000</span>
+                            <span class="text-gray-600 block">/ Lolos UTBK 2025 & Kedinasan 2025</span>
+                        </div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>1 Minggu 5x Pertemuan</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>1,5 Jam Per Hari</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Guru khusus UTBK & Kedinasan</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Try out mingguan</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Konsultasi belajar & psikolog</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Bonus modul belajar</span>
+                            </li>
+                        </ul>
+                        <button class="w-full bg-purple-600 hover:bg-purple-700 text-white py-3 rounded-lg font-semibold transition-all">Daftar Sekarang</button>
+                    </div>
+                </div>
+                
+                <!-- Promo 3 -->
+                <div class="bg-white text-gray-800 rounded-lg shadow-xl overflow-hidden transition-all card-hover animate__animated animate__pulse animate__infinite animate__slower">
+                    <div class="bg-gray-600 py-3 px-6">
+                        <h3 class="text-xl font-bold text-center text-white">PAKET SILVER</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-center mb-6">
+                            <span class="text-4xl font-bold">Rp 1.500.000</span>
+                            <span class="text-gray-600 block">/ Lolos Kedinasan 2025</span>
+                        </div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>1 Minggu 4x Pertemuan</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>2 mata pelajaran pilihan</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Guru berpengalaman</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Try out bulanan</span>
+                            </li>
+                        </ul>
+                        <button class="w-full bg-purple-600 hover:bg-purple-700 text-white py-3 rounded-lg font-semibold transition-all">Daftar Sekarang</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center animate__animated animate__fadeIn animate__delay-1s">
+                <p class="text-lg mb-4"> Paket Silver mendapatkan Bimbel Kedinasan dan UN</p>
+                <p class="text-lg mb-4"> Paket Gold mendapatkan Bimbel UTBK dan UN</p>
+                <p class="text-lg mb-4"> Paket Platinum mendapatkan Bimbel UTBK, Kedinasan dan UN</p>
+                <p class="text-lg mb-4">* Promo berlaku hingga 1 bulan sebelum UTBK</p>
+                <p class="text-lg">** Gratis konsultasi belajar untuk 100 pendaftar pertama</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12 animate__animated animate__fadeIn">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Apa Kata Mereka?</h2>
+                <div class="w-20 h-1 bg-purple-600 mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Testimoni dari orang tua dan siswa yang telah merasakan manfaat bimbingan belajar di VictoryEdu.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md animate__animated animate__fadeInLeft">
+                    <div class="flex items-center mb-4">
+                        <img src="testi1.jpg" alt="Testimonial" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Ibu Siti</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Anak saya yang biasanya malas belajar matematika sekarang jadi semangat karena metode pembelajarannya yang menyenangkan. Nilainya juga meningkat signifikan!"</p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md animate__animated animate__fadeInUp">
+                    <div class="flex items-center mb-4">
+                        <img src="testi2.jpeg" alt="Testimonial" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Budi Santoso</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Guru-guru di EduKids sangat memahami karakter anak. Anak saya yang pemalu sekarang lebih percaya diri dalam belajar dan berprestasi di sekolah."</p>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md animate__animated animate__fadeInRight">
+                    <div class="flex items-center mb-4">
+                        <img src="testi3.jpg" alt="Testimonial" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Dewi Anggraeni</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Persiapan UTBK untuk anak saya jadi lebih terarah dengan program dari EduKids. Try out berkala membantu mengukur kemampuannya secara objektif."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12 animate__animated animate__fadeIn">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Hubungi Kami</h2>
+                <div class="w-20 h-1 bg-purple-600 mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Segera daftarkan anak Anda untuk mendapatkan bimbingan belajar terbaik menjelang UTBK.</p>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-12">
+                <div class="lg:w-1/2 animate__animated animate__fadeInLeft">
+                    <form class="bg-white p-8 rounded-lg shadow-md">
+                        <div class="mb-6">
+                            <label for="name" class="block text-gray-700 font-medium mb-2">Nama Lengkap</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600">
+                        </div>
+                        <div class="mb-6">
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600">
+                        </div>
+                        <div class="mb-6">
+                            <label for="phone" class="block text-gray-700 font-medium mb-2">Nomor Telepon</label>
+                            <input type="tel" id="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600">
+                        </div>
+                        <div class="mb-6">
+                            <label for="program" class="block text-gray-700 font-medium mb-2">Program yang Diminati</label>
+                            <select id="program" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600">
+                                <option value="">Pilih Program</option>
+                                <option value="matematika">Matematika Fun</option>
+                                <option value="sains">Sains Eksperimen</option>
+                                <option value="literasi">Literasi Membaca</option>
+                                <option value="gold">Paket Gold</option>
+                                <option value="platinum">Paket Platinum</option>
+                                <option value="silver">Paket Silver</option>
+                            </select>
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-700 font-medium mb-2">Pesan</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-purple-600 hover:bg-purple-700 text-white py-3 rounded-lg font-semibold transition-all">Kirim Pesan</button>
+                    </form>
+                </div>
+                
+                <div class="lg:w-1/2 animate__animated animate__fadeInRight">
+                    <div class="bg-white p-8 rounded-lg shadow-md h-full">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-6">Informasi Kontak</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-map-marker-alt text-purple-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Alamat</h4>
+                                    <p class="text-gray-600">Jl. Semantok No. 123, Kab Nganjuk, Jawa Timur</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-phone-alt text-purple-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Telepon</h4>
+                                    <p class="text-gray-600">0895 0239 1355 (WhatsApp)</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-envelope text-purple-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Email</h4>
+                                    <p class="text-gray-600">info@edukids.com</p>
+                                    <p class="text-gray-600">pendaftaran@edukids.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-clock text-purple-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Jam Operasional</h4>
+                                    <p class="text-gray-600">Senin - Jumat: 08.00 - 17.00 WIB</p>
+                                    <p class="text-gray-600">Sabtu: 08.00 - 14.00 WIB</p>
+                                    <p class="text-gray-600">Minggu: Tutup</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8">
+                            <h4 class="font-semibold text-gray-800 mb-4">Ikuti Kami</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="bg-gray-200 hover:bg-purple-600 hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition-all">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="bg-gray-200 hover:bg-purple-600 hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition-all">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="bg-gray-200 hover:bg-purple-600 hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition-all">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                                <a href="http://wa.me/+6289502391355" class="bg-gray-200 hover:bg-purple-600 hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition-all">
+                                    <i class="fab fa-whatsapp"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center">
+                        <i class="fas fa-child-reaching text-purple-400 text-2xl mr-2"></i>
+                        <a href="#" class="text-xl font-bold">Edu<span class="text-purple-400">Kids</span></a>
+                    </div>
+                    <p class="mt-2 text-gray-400">Bimbingan Belajar Khusus Anak-Anak</p>
+                </div>
+                
+                <div class="flex flex-col sm:flex-row sm:space-x-8 space-y-4 sm:space-y-0 text-center sm:text-left">
+                    <div>
+                        <h4 class="font-semibold mb-2">Tautan Cepat</h4>
+                        <ul class="space-y-1">
+                            <li><a href="#home" class="text-gray-400 hover:text-white transition-all">Beranda</a></li>
+                            <li><a href="#about" class="text-gray-400 hover:text-white transition-all">Tentang Kami</a></li>
+                            <li><a href="#program" class="text-gray-400 hover:text-white transition-all">Program</a></li>
+                            <li><a href="#promo" class="text-gray-400 hover:text-white transition-all">Promo UTBK</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold mb-2">Layanan</h4>
+                        <ul class="space-y-1">
+                            <li><a href="http://wa.me/+6289502391355" class="text-gray-400 hover:text-white transition-all">Les Privat</a></li>
+                            <li><a href="http://wa.me/+6289502391355" class="text-gray-400 hover:text-white transition-all">Kelas Online</a></li>
+                            <li><a href="http://wa.me/+6289502391355" class="text-gray-400 hover:text-white transition-all">Try Out</a></li>
+                            <li><a href="http://wa.me/+6289502391355" class="text-gray-400 hover:text-white transition-all">Konsultasi</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold mb-2">Legal</h4>
+                        <ul class="space-y-1">
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-all">Syarat & Ketentuan</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-all">Kebijakan Privasi</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-all">FAQ</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 VictoryEdu. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-6 right-6 bg-purple-600 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg opacity-0 invisible transition-all">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Back to Top Button
+        const backToTopButton = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('opacity-0', 'invisible');
+                backToTopButton.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopButton.classList.remove('opacity-100', 'visible');
+                backToTopButton.classList.add('opacity-0', 'invisible');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Ganti fungsi animateOnScroll yang ada dengan ini
+        const animateOnScroll = () => {
+        const elements = document.querySelectorAll('.animate__animated:not(.animated)');
+    
+        elements.forEach(element => {
+        const elementPosition = element.getBoundingClientRect().top;
+        const screenPosition = window.innerHeight / 1.3;
+        
+        if (elementPosition < screenPosition) {
+            const animationClass = element.classList[1];
+            element.classList.add(animationClass);
+            element.classList.add('animated'); // Flag sudah dianimasikan
+        }
+    });
+};
+        
+        window.addEventListener('scroll', animateOnScroll);
+        window.addEventListener('load', animateOnScroll);
+
+        // Smooth scrolling untuk navigasi
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        
+        const targetId = this.getAttribute('href');
+        const targetElement = document.querySelector(targetId);
+        
+        if (targetElement) {
+            // Trigger animasi sebelum scroll
+            targetElement.querySelectorAll('.animate__animated').forEach(el => {
+                el.classList.remove('animate__fadeIn', 'animate__fadeInLeft', 'animate__fadeInRight', 'animate__fadeInUp');
+                void el.offsetWidth; // Trigger reflow
+                el.classList.add(el.classList[1]); // Tambahkan kembali kelas animasi
+            });
+            
+            // Smooth scroll
+            window.scrollTo({
+                top: targetElement.offsetTop - 80, // Sesuaikan dengan tinggi navbar
+                behavior: 'smooth'
+            });
+        }
+    });
+});
+    </script>
+</body>
+</html>
